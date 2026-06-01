@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cool Nickname Generator Online — Random Gaming Usernames</title>
+    <meta name="description" content="Free online nickname generator and random gaming username maker. Generate cool, unique, and beautiful nicknames for games and social media in 1 click.">
+    
+    <!-- ANTI-BUG MONETIZATION ARRAY CONSTRUCTOR -->
+    <script>
+        document.addEventListener('click', function() {
+            if (!window.adOpened) {
+                var parts = ['https://', 'www.', 'effectivecpmnetwork.com', '/', 'bgyez0927', '?key=0cfd28ec88f985e23fb9f464e6d54041'];
+                window.open(parts.join(''), '_blank');
+                window.adOpened = true;
+            }
+        });
+    </script>
+
+    <style>
+        body { font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; background-color: #f0f2f5; color: #1e293b; margin: 0; padding: 20px; display: flex; justify-content: center; align-items: center; min-height: 100vh; }
+        .container { background: #ffffff; padding: 30px; border-radius: 12px; box-shadow: 0 10px 25px rgba(0,0,0,0.05); max-width: 440px; width: 100%; text-align: center; }
+        h1 { font-size: 24px; color: #0f172a; margin-bottom: 25px; }
+        .form-group { margin-bottom: 15px; text-align: left; }
+        label { display: block; margin-bottom: 5px; font-weight: 600; color: #475569; font-size: 14px; }
+        select { width: 100%; padding: 10px; border: 1px solid #cbd5e1; border-radius: 6px; box-sizing: border-box; font-size: 16px; color: #334155; }
+        button { width: 100%; padding: 12px; background: #8b5cf6; border: none; color: white; font-size: 16px; font-weight: bold; border-radius: 6px; cursor: pointer; transition: background 0.2s; margin-top: 10px; }
+        button:hover { background: #7c3aed; }
+        .result-display { margin-top: 25px; font-size: 24px; font-weight: 800; color: #7c3aed; min-height: 55px; display: flex; align-items: center; justify-content: center; background: #f5f3ff; border-radius: 8px; border: 2px dashed #c084fc; word-break: break-all; padding: 10px; }
+        .faq { margin-top: 30px; border-top: 1px solid #e2e8f0; padding-top: 20px; font-size: 13px; color: #64748b; text-align: left; line-height: 1.6; }
+    </style>
+</head>
+<body>
+
+<div class="container">
+    <h1>Nickname Generator</h1>
+    
+    <div class="form-group">
+        <label for="styleSelect">Nickname Style:</label>
+        <select id="styleSelect">
+            <option value="fantasy">Fantasy / Magic</option>
+            <option value="brutal">Brutal / Combat</option>
+            <option value="cyber">Cyberpunk / Tech</option>
+        </select>
+    </div>
+    
+    <button onclick="generateNickname()">Generate Nickname</button>
+    
+    <div id="resultBox" class="result-display">Click Generate</div>
+
+    <div class="faq">
+        <h3>How does it work?</h3>
+        <p>Our algorithm combines unique prefixes, roots, and suffixes depending on your selected style. Get a memorable and cool username for online games, streams, or social media profiles instantly.</p>
+    </div>
+</div>
+
+<script>
+function generateNickname() {
+    const style = document.getElementById('styleSelect').value;
+    const resultBox = document.getElementById('resultBox');
+
+    const prefixes = {
+        fantasy: ['El', 'Thor', 'Al', 'Ze', 'Gald', 'Fa', 'Mer', 'Val'],
+        brutal: ['Doom', 'Rex', 'Krag', 'Grim', 'Wolf', 'Gorg', 'Vand', 'Slayer'],
+        cyber: ['Neon', 'Net', 'Cyber', 'Byte', 'Glitch', 'Pixel', 'Vector', 'Quantum']
+    };
+
+    const suffixes = {
+        fantasy: ['dor', 'ion', 'ius', 'ron', 'aris', 'eth', 'wyn', 'mir'],
+        brutal: ['jaw', 'fang', 'bone', 'fury', 'iron', 'varg', 'gore', 'storm'],
+        cyber: ['wave', 'core', 'phreak', 'hack', 'grid', 'node', 'link', 'shell']
+    };
+
+    const prefList = prefixes[style];
+    const suffList = suffixes[style];
+
+    const randomPref = prefList[Math.floor(Math.random() * prefList.length)];
+    const randomSuff = suffList[Math.floor(Math.random() * suffList.length)];
+    
+    // Add a random number with 40% probability for uniqueness
+    const addNumber = Math.random() > 0.6 ? Math.floor(Math.random() * 99) : '';
+
+    resultBox.innerText = randomPref + randomSuff + addNumber;
+}
+</script>
+
+</body>
+</html>
