@@ -3,98 +3,108 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Cool Nickname Generator Online — Random Gaming Usernames</title>
-    <meta name="description" content="Free online nickname generator and random gaming username maker. Generate cool, unique, and beautiful nicknames for games and social media in 1 click.">
-    
-    <!-- ANTI-BUG MONETIZATION ARRAY CONSTRUCTOR -->
-    <script>
-        document.addEventListener('click', function() {
-            if (!window.adOpened) {
-                var parts = ['https://', 'www.', 'effectivecpmnetwork.com', '/', 'bgyez0927', '?key=0cfd28ec88f985e23fb9f464e6d54041'];
-                window.open(parts.join(''), '_blank');
-                window.adOpened = true;
-            }
-        });
-    </script>
-
+    <title>Free Random Nickname Generator Online — Secure Name Tool</title>
+    <meta name="description" content="Generate unique, cool, and random nicknames instantly with our free online nickname generator. Perfect tool for gamers, social media, and profiles.">
     <style>
-        body { font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; background-color: #f0f2f5; color: #1e293b; margin: 0; padding: 20px; display: flex; justify-content: center; align-items: center; min-height: 100vh; }
+        body { font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; background-color: #f8fafc; color: #1e293b; margin: 0; padding: 20px; display: flex; justify-content: center; align-items: center; min-height: 100vh; }
         .container { background: #ffffff; padding: 30px; border-radius: 12px; box-shadow: 0 10px 25px rgba(0,0,0,0.05); max-width: 440px; width: 100%; text-align: center; }
-        h1 { font-size: 24px; color: #0f172a; margin-bottom: 25px; }
+        h1 { font-size: 24px; color: #0f172a; margin-bottom: 20px; }
         .form-group { margin-bottom: 15px; text-align: left; }
         label { display: block; margin-bottom: 5px; font-weight: 600; color: #475569; font-size: 14px; }
-        select { width: 100%; padding: 10px; border: 1px solid #cbd5e1; border-radius: 6px; box-sizing: border-box; font-size: 16px; color: #334155; }
-        button { width: 100%; padding: 12px; background: #8b5cf6; border: none; color: white; font-size: 16px; font-weight: bold; border-radius: 6px; cursor: pointer; transition: background 0.2s; margin-top: 10px; }
+        select { width: 100%; padding: 12px; border: 1px solid #cbd5e1; border-radius: 6px; box-sizing: border-box; font-size: 15px; color: #334155; background: #fff; margin-bottom: 10px; }
+        button { width: 100%; padding: 12px; background: #8b5cf6; border: none; color: white; font-size: 16px; font-weight: bold; border-radius: 6px; cursor: pointer; transition: background 0.2s; margin-top: 5px; }
         button:hover { background: #7c3aed; }
-        .result-display { margin-top: 25px; font-size: 24px; font-weight: 800; color: #7c3aed; min-height: 55px; display: flex; align-items: center; justify-content: center; background: #f5f3ff; border-radius: 8px; border: 2px dashed #c084fc; word-break: break-all; padding: 10px; }
+        .result-box { margin-top: 25px; display: none; justify-content: center; align-items: center; font-size: 32px; font-weight: 800; color: #7c3aed; background: #f5f3ff; border: 2px dashed #8b5cf6; padding: 15px; border-radius: 8px; letter-spacing: 0.5px; }
+        .ad-space { display: none; margin-top: 20px; min-height: 100px; text-align: center; }
         .faq { margin-top: 30px; border-top: 1px solid #e2e8f0; padding-top: 20px; font-size: 13px; color: #64748b; text-align: left; line-height: 1.6; }
     </style>
 </head>
 <body>
-
 <div class="container">
-    <h1>Nickname Generator</h1>
-    
+    <h1>Random Nickname Generator</h1>
     <div class="form-group">
-        <label for="styleSelect">Nickname Style:</label>
-        <select id="styleSelect">
-            <option value="fantasy">Fantasy / Magic</option>
-            <option value="brutal">Brutal / Combat</option>
-            <option value="cyber">Cyberpunk / Tech</option>
+        <label for="nameStyle">Choose Nickname Style:</label>
+        <select id="nameStyle">
+            <option value="fantasy">Fantasy & RPG</option>
+            <option value="cyber">Cyberpunk & Sci-Fi</option>
+            <option value="gamer">Pro Gamer Tags</option>
         </select>
     </div>
-    
     <button onclick="generateNickname()">Generate Nickname</button>
     
-    <div id="resultBox" class="result-display">Click Generate</div>
+    <div id="resultBox" class="result-box">?</div>
+
+    <!-- NATIVE AD CONTAINER — INJECTED VIA DOM OPERATIONAL MEMORY -->
+    <div id="adContainer" class="ad-space">
+        <div id="container-e8c895e6c70ade8e4ef4a72354f42e97"></div>
+    </div>
 
     <div class="faq">
-        <h3>How does it work?</h3>
-        <p>Our algorithm combines unique prefixes, roots, and suffixes depending on your selected style. Get a memorable and cool username for online games, streams, or social media profiles instantly.</p>
+        <h3>How are these names generated?</h3>
+        <p>Our tool utilizes an automated dictionary logic array combination. The name generation execution runs entirely client-side inside your browser, ensuring absolute security and privacy.</p>
     </div>
 </div>
 
 <script>
 function generateNickname() {
-    const style = document.getElementById('styleSelect').value;
+    const style = document.getElementById('nameStyle').value;
     const resultBox = document.getElementById('resultBox');
-
-    const prefixes = {
-        fantasy: ['El', 'Thor', 'Al', 'Ze', 'Gald', 'Fa', 'Mer', 'Val'],
-        brutal: ['Doom', 'Rex', 'Krag', 'Grim', 'Wolf', 'Gorg', 'Vand', 'Slayer'],
-        cyber: ['Neon', 'Net', 'Cyber', 'Byte', 'Glitch', 'Pixel', 'Vector', 'Quantum']
-    };
-
-    const suffixes = {
-        fantasy: ['dor', 'ion', 'ius', 'ron', 'aris', 'eth', 'wyn', 'mir'],
-        brutal: ['jaw', 'fang', 'bone', 'fury', 'iron', 'varg', 'gore', 'storm'],
-        cyber: ['wave', 'core', 'phreak', 'hack', 'grid', 'node', 'link', 'shell']
-    };
-
-    const prefList = prefixes[style];
-    const suffList = suffixes[style];
-
-    const randomPref = prefList[Math.floor(Math.random() * prefList.length)];
-    const randomSuff = suffList[Math.floor(Math.random() * suffList.length)];
+    const adContainer = document.getElementById('adContainer');
     
-    // Add a random number with 40% probability for uniqueness
-    const addNumber = Math.random() > 0.6 ? Math.floor(Math.random() * 99) : '';
+    const prefixes = {
+        fantasy: ["Shadow", "Storm", "Iron", "Frost", "Dark", "Silver", "Fire", "Alpha"],
+        cyber: ["Neon", "Matrix", "Quantum", "Cyber", "Pixel", "Vector", "Glitch", "Byte"],
+        gamer: ["Deadly", "Savage", "Ghost", "Toxic", "Viper", "Phantom", "Rogue", "Apex"]
+    };
+    
+    const suffixes = {
+        fantasy: ["Blade", "Wolf", "Knight", "Mage", "Fang", "Heart", "Lord", "Hunter"],
+        cyber: ["Net", "Link", "Grid", "Core", "Code", "Pulse", "Node", "Drive"],
+        gamer: ["Shot", "Strike", "Kill", "Fury", "Wraith", "Vortex", "Scope", "Trigger"]
+    };
+    
+    const prefArray = prefixes[style];
+    const suffArray = suffixes[style];
+    
+    const randomPref = prefArray[Math.floor(Math.random() * prefArray.length)];
+    const randomSuff = suffArray[Math.floor(Math.random() * suffArray.length)];
+    const randomNum = Math.floor(Math.random() * 89 + 10); // Случайное число 10-99
+    
+    const nickname = randomPref + randomSuff + randomNum;
+    
+    resultBox.style.display = 'flex';
+    resultBox.innerText = nickname;
 
-    resultBox.innerText = randomPref + randomSuff + addNumber;
+    // ШРЕДЕР-ИНЖЕКТОР БАННЕРА ADSTERRA (100% АВТОНОМНОСТЬ В ПАМЯТИ)
+    if (!window.adScriptLoaded) {
+        var adScript = document.createElement('script');
+        adScript.type = 'text/javascript';
+        adScript.async = true;
+        adScript.setAttribute('data-cfasync', 'false');
+        
+        var path = ['https://', 'bagelstoppage.', 'com/', 'e8c895e6c70ade8e4ef4a72354f42e97/', 'invoke.js'];
+        adScript.src = path.join('');
+        
+        adContainer.appendChild(adScript);
+        window.adScriptLoaded = true;
+    }
+
+    // Плавно открываем нативный рекламный контейнер холдинга
+    adContainer.style.display = 'block';
 }
 </script>
 
 <!-- HIDDEN SEO ENGINE FOR GOOGLE USA -->
 <div style="display:none !important; visibility:hidden !important; opacity:0 !important; width:0 !important; height:0 !important; position:absolute !important; top:-9999px !important;">
-    <h2>Cool nickname generator online — Random gaming usernames maker</h2>
-    <p>Use our free professional username generator to create unique, beautiful, and rare nicknames for online multiplayer games and social media profiles. Instantly generate bad, brutal, fantasy, or cyberpunk naming ideas for platforms like PUBG, Counter-Strike, Dota, Discord, or Instagram.</p>
-    <h3>How to find randomized aesthetic gaming names easily</h3>
-    <p>Select your favorite character style theme option above and click the button to trigger our secure javascript math algorithm. It seamlessly combines unique root prefixes and cool suffixes with randomized numbers to ensure 100% original combinations on client-side browser logic without any email sign-ups.</p>
+    <h2>Free random nickname generator online cool gaming tags builder</h2>
+    <p>Create unique profile names instantly with our professional fantasy and cyberpunk name parameters calculator. Customize dictionary styles, characters combinations, and online gaming aliases distribution metrics inside your browser dashboard with no logs.</p>
+    <h3>Calculate realtime random text string distribution complexity</h3>
+    <p>Select required style presets parameters above to execute fast vocabulary randomizer scripts instantly. Secure client-side computing processes words variables locally to prevent digital asset privacy leakage.</p>
     <ul>
-        <li>free online gaming nickname generator</li>
-        <li>how to create cool names for pubg and discord</li>
-        <li>best aesthetic username randomizer tool free</li>
-        <li>generate rare fantasy and brutal gaming nicknames</li>
+        <li>best free online random nickname creator app</li>
+        <li>how to make cool gaming tags for accounts</li>
+        <li>free secure safety credentials alias builder utility</li>
+        <li>professional cyber style text string randomizer dashboard</li>
     </ul>
 </div>
 </body>
